@@ -27,7 +27,7 @@ disable-model-invocation: true
    - 단일 형식: `outputs/{날짜}_{형식}_{슬러그}/` (형식 이름: deck은 `presentation`, thumbnail은 `youtube`)
    - `all`: `outputs/{날짜}_campaign_{슬러그}/` 아래 `deck/`, `cardnews/`, `newsletter/`, `thumbnail/`
 5. 도구 확인: `<도구>/node_modules`가 없으면 `bash <플러그인>/scripts/setup.sh`. 경고(서체·Chrome·pptx 스킬 없음)는 보고에 넣고 계속한다.
-6. 읽기: `CLAUDE.md`(3장 라우팅, 5장 형식 가이드), `_context/`(brand.json 포함), 해당 형식 템플릿, `<플러그인>/skills/make/reference/formats.md`.
+6. 읽기: `_context/`(brand.json·qa-checklist 포함), **이번에 만드는 형식의** 템플릿만, `<플러그인>/skills/make/reference/formats.md`. (CLAUDE.md는 이미 맥락에 있다.)
 
 ## 1. 리서치 (agent-marketing:researcher, 병렬)
 
@@ -73,7 +73,7 @@ disable-model-invocation: true
 ## 6. 수정 루프 (최대 2회)
 
 - 반려 항목 중 문구·사실 → 편집장이 고친다. 레이아웃(V1~V6) → `visual-builder`에 해당 장만 다시 맡긴다.
-- 고친 형식만 `reviewer`로 재검수한다. 2회 뒤에도 반려면 멈추고 보고에 남긴다 (억지로 통과시키지 않는다).
+- 고친 형식만 재검수한다. **새 reviewer를 띄우지 말고 1차 검수자에게 SendMessage로 이어서 보낸다** (기준 문서를 다시 읽지 않아 토큰이 적게 든다). 바뀐 부분 목록을 함께 보낸다. 2회 뒤에도 반려면 멈추고 보고에 남긴다 (억지로 통과시키지 않는다).
 
 ## 7. 마무리
 

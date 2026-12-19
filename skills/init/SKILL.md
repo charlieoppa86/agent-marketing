@@ -36,6 +36,7 @@ disable-model-invocation: true
 ## 5. CLAUDE.md · 템플릿 · 권한
 - `<플러그인>/templates/CLAUDE.template.md`를 `CLAUDE.md`로 만들고 `{{ }}`를 입력 시트 값으로 채운다 (리서치 범위, 이미지 생성 도구와 자동 허용 한도, 카드뉴스 기본 스타일). 200줄 이하.
 - 형식 템플릿 4종(`<플러그인>/templates/{presentation,card_news,newsletter,youtube_thumbnail}.md`)을 `_templates/`로 복사하고 예시 문구를 새 브랜드로 고친다. 입력 시트 F의 레퍼런스 이미지가 있으면 `_templates/`로 옮기고 치환표(레퍼런스 색 → 브랜드 색)를 적는다.
+- `<플러그인>/templates/rules/content-qa.md`를 `.claude/rules/content-qa.md`로 복사한다 (검수 기준을 콘텐츠 작업 때만 불러오는 경로 한정 규칙). `<플러그인>/templates/ideas.md`를 `_templates/ideas.md`로 복사한다.
 - `.claude/settings.json`에 `.env` 보호 규칙(`permissions.deny`: `Read(./.env)`, `Read(./.env.*)`, `Edit(./.env*)`, `Write(./.env*)`)을 넣을지 사용자에게 제안한다 (이미 있으면 유지).
 
 ## 6. 도구와 화면
