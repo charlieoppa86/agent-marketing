@@ -1,0 +1,14 @@
+{
+  "name": "agent-marketing",
+  "owner": { "name": "Charlie Lee", "url": "https://github.com/charlieoppa86" },
+  "description": "Marketing agent team plugin for Claude Code (Korean-first).",
+  "plugins": [
+    {
+      "name": "agent-marketing",
+      "source": "./",
+      "description": "브랜드 마케팅 에이전트 팀: /agent-marketing:init 으로 세팅, /agent-marketing:all 로 콘텐츠 세트 제작",
+      "category": "marketing",
+      "tags": ["marketing", "content", "korean"]
+    }
+  ]
+}

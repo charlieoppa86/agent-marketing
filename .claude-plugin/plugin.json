@@ -1,0 +1,24 @@
+{
+  "name": "agent-marketing",
+  "displayName": "Agent Marketing",
+  "version": "0.1.0",
+  "description": "브랜드 정보만 입력하면 마케팅 에이전트 팀(편집장 + 리서처·비주얼 빌더·검수자)을 세팅하고, 명령 한 줄로 발표자료·카드뉴스·뉴스레터·유튜브 썸네일을 리서치부터 독립 검수까지 만든다.",
+  "author": {
+    "name": "Charlie Lee",
+    "url": "https://github.com/charlieoppa86"
+  },
+  "homepage": "https://github.com/charlieoppa86/agent-marketing",
+  "repository": "https://github.com/charlieoppa86/agent-marketing",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "content",
+    "card-news",
+    "presentation",
+    "newsletter",
+    "youtube-thumbnail",
+    "subagents",
+    "korean"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

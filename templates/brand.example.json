@@ -1,0 +1,19 @@
+{
+  "name": "어썸me",
+  "url": "https://aweso-me.vercel.app",
+  "operator": "DASHOUT",
+  "contact": "",
+  "lang": "ko",
+  "font": "Pretendard",
+  "logo": { "text": "어썸", "badge": "me", "image": "" },
+  "colors": {
+    "bg": "#0c0d11", "surface": "#14161b", "line": "#252830", "ring": "#343843",
+    "title": "#f1f2f5", "body": "#e2e4e9", "sub": "#acb1bb", "mute": "#8d939f",
+    "accent": "#2563eb", "accentLight": "#3b82f6",
+    "gradient": ["#3b82f6", "#8b5cf6", "#d946ef"]
+  },
+  "capture": {
+    "pages": [["home", "/"], ["example", "/example"]],
+    "hideBottomFixed": false
+  }
+}
